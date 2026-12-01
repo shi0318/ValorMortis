@@ -55,6 +55,8 @@ Keep the Halloween skins separate from this comparison. The update adds themed a
 
 Valor Mortis also lets William use supernatural abilities and enhance attacks. Introduce one ability into a routine you already understand rather than replacing every failed defense with another effect. Decide what you want the ability to achieve in that encounter, then check whether it actually changes the situation. A power that helps you regain control may be more useful to your present playstyle than one used only because it looked impressive in a clip.
 
+If you are practicing with the retail Shield equipped, use the [Shield Transmutation and critical attack guide](/shield-transmutation-critical-attack/) to separate the barrier release from the critical input and check the November 23 input-lock fix.
+
 Boss encounters need particular care when comparing clips. The October 27 notes repair several interactions involving Stasis, Fire Transmutations, the Rapier, and specific bosses. A video of a boss failing to attack may show an old bug rather than a strategy that remains available. Learn the intended attack sequence and use current feedback. If an opponent becomes inert or an ability persists unexpectedly, do not build your whole route around reproducing that behavior on a different patch.
 
 ## Finish each session with one repeatable improvement
