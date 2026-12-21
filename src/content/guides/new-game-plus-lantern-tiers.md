@@ -30,6 +30,8 @@ Lyrical Games and One More Level described the mode in an [official update annou
   <figcaption>Official Valor Mortis artwork from the Steam media gallery, used here to illustrate a second run rather than as evidence of a specific New Game+ scene.</figcaption>
 </figure>
 
+
+For the December 16 one-million-player announcement and the Deluxe versus standard decision around the announced 2027 story DLC, see the [Deluxe and story DLC checks guide](/valor-mortis-deluxe-story-dlc-checks/).
 ## Confirm the update before you plan a reset
 
 New Game+ arrives with the December 10 patch, so check the build you actually have before treating a missing trigger as a bug. On PC, confirm the client has finished updating the game and, if you run third-party modifications or configuration overrides, note them before launching. On console, confirm the update is installed from the system's game menu. Then load the save that has defeated the final boss and check that the Lantern interaction is available.
