@@ -23,7 +23,7 @@ faqs:
     answer: "No. New Game+ is a free update. Deluxe is a separate purchase decision about cosmetics and the announced future DLC."
 ---
 
-**On December 16, 2026 One More Level announced that Valor Mortis had reached one million players and confirmed that a story DLC is planned for 2027.** The same announcement names a new cosmetic weapon set for Deluxe Edition owners. This page owns one purchase question: Deluxe or standard during the December sale, given what is and is not confirmed about the DLC. It does not describe combat, skills or the free New Game+ update — the [New Game+ guide](/new-game-plus-lantern-tiers/) and the [guide directory](/guides/) keep those answers.
+**On December 16, 2026 One More Level announced that Valor Mortis had reached one million players and confirmed that a story DLC is planned for 2027.** The same announcement names a new cosmetic weapon set for Deluxe Edition owners. This page owns one purchase question: Deluxe or standard during the December sale, given what is and is not confirmed about the DLC. It does not describe combat, skills or the free New Game+ update — the [New Game+ guide](/new-game-plus-lantern-tiers/), the [accessibility and controller guide](/valor-mortis-accessibility-and-controller-guide/) and the [guide directory](/guides/) keep those answers.
 
 <figure>
   <img src="/images/vm-paris-nightmare.webp" alt="Valor Mortis artwork from the game's Paris nightmare setting, used to introduce the edition purchase decision" width="1600" height="900" loading="lazy" decoding="async" />
