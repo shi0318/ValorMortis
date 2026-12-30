@@ -19,8 +19,8 @@ export const SOURCES = {
     url: 'https://store.steampowered.com/app/2828710/Valor_Mortis/',
     publisher: 'Valve / Steam',
     status: 'platform',
-    lastChecked: '2026-11-11',
-    note: 'App id 2828710 — released October 13, 2026; current retail PC requirements include 60 GB and SSD; platform, purchase and Demo details are kept separate.',
+    lastChecked: '2026-12-30',
+    note: 'App id 2828710 — released October 13, 2026; retail minimum PC requirements (Ryzen 5 3600 / i5-10600K, 16 GB RAM, RX 5600 XT / GTX 1660Ti, 60 GB SSD, 30 FPS @ 1080p Low with upscaling), 60 FPS @ 1440p Medium with upscaling note, 39 achievements, 14 languages with English audio, and five accessibility flags.',
   },
   steamDemo: {
     label: 'Valor Mortis Demo Steam page',

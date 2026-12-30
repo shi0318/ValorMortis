@@ -45,6 +45,8 @@ The fifth flag is the one most players search for. It confirms that the store pr
 
 Steam lists **full controller support** and separately names **Xbox controller** support, while **DUALSHOCK Controller (USB only)** and **DualSense Controller (USB only)** are the exact words for PlayStation pads. If you plan to use a Sony pad on PC, plan for a wired USB connection rather than Bluetooth. No official button map, adaptive-trigger support or haptics statement appears in the cited listing.
 
+For the full CPU, GPU, RAM and frame-rate baseline behind that SSD line, see the [PC requirements and performance baseline guide](/valor-mortis-pc-requirements-and-performance-baseline/).
+
 Other store facts worth checking before installation:
 
 - **Storage:** an SSD is required, and the system-requirements note cites 60 FPS at 1440p on Medium with upscaling.
